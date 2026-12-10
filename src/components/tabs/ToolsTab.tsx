@@ -114,6 +114,12 @@ const tools: Tool[] = [
     links: [{ label: "Go to SatSub", url: "https://satsub.streamlit.app/" }]
   },
   {
+    name: "OcarinaDocker",
+    image: "OcarinaDocker.png",
+    description: "OcarinaDocker is a molecular docking virtual screening tool built on Open Babel and AutoDock Vina. Starting from a file of SMILES codes, it generates the 3D structures, converts them to PDBQT, docks each ligand against a receptor, and presents the results in a table sorted by score. It offers both a graphical interface for desktop use and a terminal interface for servers and automation.",
+    links: [{ label: "Go to OcarinaDocker (GitHub)", url: "https://github.com/evomol-lab/ocarinadocker" }]
+  },
+  {
     name: "The Pensieve Plotter",
     image: "PensievePlotter.png",
     description: "An interactive tool for visualizing Extended Bayesian Skyline Plots (EBSP) from BEAST log files.",
