@@ -1,6 +1,6 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { ExternalLink } from "lucide-react";
+import { ExternalLink, GraduationCap } from "lucide-react";
 
 interface Tool {
   name: string;
@@ -131,14 +131,9 @@ const ToolsTab = () => {
             Our Bioinformatics tutorials page:
           </h2>
           <Button asChild className="bg-gradient-primary hover:opacity-90 transition-opacity text-white">
-            <a
-              href="https://jpmslima.github.io"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2"
-            >
-              Tutoriais BioinfoX
-              <ExternalLink className="h-4 w-4" />
+            <a href="/tutorials/" className="flex items-center gap-2">
+              Teaching Resources
+              <GraduationCap className="h-4 w-4" />
             </a>
           </Button>
         </CardContent>

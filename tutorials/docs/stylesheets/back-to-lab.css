@@ -1,0 +1,34 @@
+/* Button linking back to the main EvoMol-Lab site */
+.back-to-lab {
+  padding: 0 0.6rem 0.8rem;
+}
+
+.md-typeset .back-to-lab__button {
+  display: block;
+  padding: 0.5em 0.8em;
+  font-size: 0.7rem;
+  text-align: center;
+}
+
+.back-to-lab--mobile {
+  display: none;
+}
+
+/* Below this width the theme hides the right-hand menu */
+@media screen and (max-width: 59.984375em) {
+  .md-main__inner {
+    flex-wrap: wrap;
+  }
+
+  .back-to-lab--mobile {
+    display: block;
+    width: 100%;
+    padding: 0 0.8rem;
+  }
+}
+
+@media print {
+  .back-to-lab {
+    display: none;
+  }
+}

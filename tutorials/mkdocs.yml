@@ -82,6 +82,7 @@ nav:
 
 theme:
   name: material
+  custom_dir: overrides
   font:
     text: Roboto
     code: Roboto Mono
@@ -108,6 +109,9 @@ extra:
     - name: Español
       link: /tutorials/es/
       lang: es
+
+extra_css:
+  - stylesheets/back-to-lab.css
 
 plugins:
   - search

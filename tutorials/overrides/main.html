@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{#- Same as the theme's site_nav block, plus the button above the right-hand menu -#}
+{% block site_nav %}
+  {% if nav %}
+    {% if page.meta and page.meta.hide %}
+      {% set hidden = "hidden" if "navigation" in page.meta.hide %}
+    {% endif %}
+    <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" {{ hidden }}>
+      <div class="md-sidebar__scrollwrap">
+        <div class="md-sidebar__inner">
+          {% include "partials/nav.html" %}
+        </div>
+      </div>
+    </div>
+  {% endif %}
+  <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+    <div class="md-sidebar__scrollwrap">
+      <div class="md-sidebar__inner">
+        <div class="md-typeset back-to-lab">
+          {% include "partials/back-to-lab.html" %}
+        </div>
+        {% if not (page.meta and page.meta.hide and "toc" in page.meta.hide) %}
+          {% include "partials/toc.html" %}
+        {% endif %}
+      </div>
+    </div>
+  </div>
+{% endblock %}
+
+{#- The right-hand menu is hidden on small screens, so show the button above the content -#}
+{% block container %}
+  <div class="md-typeset back-to-lab back-to-lab--mobile">
+    {% include "partials/back-to-lab.html" %}
+  </div>
+  {{ super() }}
+{% endblock %}

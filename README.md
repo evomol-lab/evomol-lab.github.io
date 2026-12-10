@@ -16,7 +16,7 @@ O Laboratório de Evolução de Moléculas e Sistemas (EvoMol-Lab) é um dos gru
 
 ## Our tutorials page:
 
-[Tutoriais BioinfoX](https://jpmslima.github.io)
+[Teaching Resources](https://evomol-lab.github.io/tutorials/)
 
 ## Our tools:
 

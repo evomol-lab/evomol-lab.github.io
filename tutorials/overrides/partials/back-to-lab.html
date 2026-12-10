@@ -1,0 +1,9 @@
+{#- Link back to the main EvoMol-Lab site (served at the domain root) -#}
+{% set labels = {
+  "pt": "Voltar ao EvoMol-Lab",
+  "en": "Back to EvoMol-Lab",
+  "es": "Volver a EvoMol-Lab"
+} %}
+<a href="/" class="md-button md-button--primary back-to-lab__button">
+  {{ labels.get(config.theme.language, labels["en"]) }}
+</a>
